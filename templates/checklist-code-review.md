@@ -1,6 +1,6 @@
 # Checklist de Code Review
 
-> Versão condensada para colar em um PR. Versão completa com contexto: [docs/04-qualidade-testes/code-review.md](../docs/04-qualidade-testes/code-review.md).
+> Versão condensada para colar em um PR. Versão completa com contexto: [docs/04-qualidade-e-testes/code-review.md](../docs/04-qualidade-e-testes/code-review.md).
 
 - [ ] O objetivo da alteração está claro.
 - [ ] O código é legível e os nomes são claros.

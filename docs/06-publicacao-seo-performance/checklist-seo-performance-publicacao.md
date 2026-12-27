@@ -1,7 +1,15 @@
 # Checklist de Fechamento SEO, Performance e Publicação de Sistema Web
 
+## Por que isso importa
+
+É fácil terminar de programar uma funcionalidade e achar que o projeto "está pronto" — o código funciona, a tela abre, o formulário envia. Mas "pronto para o desenvolvedor" e "pronto para publicação" são coisas diferentes: falta verificar se o Google consegue indexar a página, se o link compartilhado no WhatsApp mostra uma prévia decente, se o site carrega rápido no celular de alguém com internet ruim, se não sobrou nenhuma chave secreta exposta no código que vai para produção. Cada um desses itens, sozinho, parece pequeno — mas é a soma deles que decide se o projeto parece amador ou profissional para quem nunca viu o código por dentro.
+
+## Como usar este checklist
+
 > Use este checklist antes de considerar um site, sistema web, landing page ou aplicação institucional como pronto para publicação.
 > A ideia é verificar **SEO técnico**, **metadata**, **performance**, **acessibilidade**, **segurança**, **conteúdo**, **indexação** e **qualidade de entrega**.
+
+Ele é longo de propósito — cobre desde decisões de domínio até revisão de texto. Não precisa passar por todas as seções em todo projeto: pule as que não se aplicam (ex.: a seção de e-commerce, se o projeto não vende nada) e use a seção 37 quando precisar de uma revisão rápida em vez da lista completa. Volte a ele em três momentos diferentes do projeto — antes de desenvolver, antes de publicar, e depois de publicar — não só uma vez no final (ver seção 38).
 
 ---
 
@@ -1324,3 +1332,9 @@ SEO e performance não são uma etapa única no fim do projeto. O ideal é usar 
 3. **Depois de publicar**, para validar indexação, performance e comportamento real.
 
 Um sistema bem finalizado não é apenas o que “funciona”. É o que pode ser encontrado, carregado rápido, usado com clareza, compartilhado corretamente, monitorado e mantido com segurança.
+
+---
+
+## Para praticar
+
+Aplique este checklist agora no seu próprio projeto (mesmo que ainda não esteja pronto para publicar). Use a seção 37 (checklist resumido) como primeira passada rápida, e volte às seções completas para qualquer item que ficar marcado como pendente ou incerto.

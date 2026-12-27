@@ -1,6 +1,6 @@
 # Checklist Pré-Deploy
 
-> Versão condensada para colar em um projeto novo. Versão completa com contexto: [docs/05-devops-entrega/checklist-pre-deploy.md](../docs/05-devops-entrega/checklist-pre-deploy.md).
+> Versão condensada para colar em um projeto novo. Versão completa com contexto: [docs/05-entrega-e-devops/checklist-pre-deploy.md](../docs/05-entrega-e-devops/checklist-pre-deploy.md).
 
 - [ ] Build executa sem erro.
 - [ ] Lint executa sem erro crítico.
